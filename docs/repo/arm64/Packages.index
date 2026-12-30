@@ -1,0 +1,15 @@
+NAME=aluox-hello
+VERSION=1.0
+ARCH=arm64
+DESCRIPTION=Simple greeting tool
+FILENAME=aluox-hello-1.0.aluox
+SIZE=315
+SHA256=bbe6d4a3723e6df2ebe3d4c103c91fa71d1df1516e7e2c33fc3981ccff430849
+
+NAME=aluox-logo
+VERSION=1.0
+ARCH=arm64
+DESCRIPTION=Prints Aluox OS banner
+FILENAME=aluox-logo-1.0.aluox
+SIZE=312
+SHA256=c76ec1ebcb6e4cffda9963bed9849b698c8fe48706d840807ffe8e1247f24b97
