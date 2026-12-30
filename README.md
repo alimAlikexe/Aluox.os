@@ -1,57 +1,57 @@
 Aluox OS
 
-🇮🇶 الوصف بالعربية
-
-Aluox OS هو مشروع طموح لتطوير توزيعة Linux خاصة ومستقلة بهوية بصرية وتقنية مميزة. يهدف المشروع إلى بناء نظام تشغيل متكامل انطلاقاً من مكونات Linux الأساسية، مع تطوير أدوات وبرامج وبيئة استخدام خاصة تحمل اسم Aluox.
-
-بدأ المشروع برؤية إنشاء توزيعة Linux يمكن تطويرها وتوسيعها تدريجياً، مع التركيز في البداية على معمارية ARM64، والعمل مستقبلاً على دعم معمارية x86_64 لتوفير إمكانية تشغيل النظام على أجهزة الكمبيوتر المحمولة والمكتبية.
-
-لا يهدف Aluox OS إلى الاكتفاء بتغيير شكل توزيعة موجودة، بل يسعى إلى بناء مكونات النظام وتطوير أدواته الخاصة، وإعطائه هوية مستقلة من حيث التصميم والبنية وتجربة الاستخدام.
-
-أهداف المشروع
-
-- بناء نظام Linux باستخدام مكوناته الأساسية.
-- تطوير نواة Linux وإعدادها لتناسب أهداف المشروع.
-- استخدام BusyBox لتوفير الأدوات الأساسية في المراحل الأولى.
-- تطوير أدوات نظام خاصة باسم Aluox.
-- إنشاء مدير حزم ومستودعات خاصة بالمشروع.
-- تطوير متجر تطبيقات خاص باسم Aluox Store.
-- تصميم وتخصيص بيئة سطح المكتب.
-- العمل على دعم ARM64 وx86_64.
-- توفير نظام قابل للتطوير والتحديث مستقبلاً.
-
-مراحل التطوير
-
-يبدأ العمل على ARM64 باستخدام بيئة التطوير المتاحة، ثم يتوسع المشروع تدريجياً نحو بناء نظام مكتبي متكامل، مع التخطيط لدعم أجهزة الكمبيوتر بمعمارية x86_64.
-
-حالة المشروع: تجريبي، قيد التطوير والتجربة. قد تتغير المكونات والخطط مع تقدم العمل.
+An experimental Linux distribution built with its own identity and tools.
 
 ---
 
-🌍 English Description
+الوصف بالعربية
 
-Aluox OS is an ambitious project focused on developing a custom Linux distribution with its own visual identity, system components, and software ecosystem.
+Aluox OS هو مشروع لتطوير توزيعة Linux تجريبية بهوية بصرية وتقنية مستقلة. يهدف المشروع إلى بناء نظام تشغيل تدريجيًا باستخدام مكونات Linux الأساسية، مع تطوير أدوات وبرامج وبيئة استخدام خاصة تحمل اسم Aluox.
 
-The project aims to build a complete operating system using Linux's fundamental components while gradually developing custom tools, applications, and a distinctive user experience under the Aluox name.
+يبدأ التطوير باستهداف معمارية ARM64، مع التخطيط لدعم x86_64 مستقبلًا.
 
-The initial development target is the ARM64 architecture, with future plans to support x86_64, allowing the system to expand toward laptops and desktop computers.
+لا يهدف المشروع إلى مجرد تغيير شكل توزيعة موجودة، بل إلى تطوير مكونات النظام وأدواته وتجربة استخدامه بصورة مستقلة.
 
-Aluox OS is not intended to be simply a visual modification of an existing Linux distribution. Its long-term vision is to develop its own system components, utilities, package management tools, and desktop experience.
+أهداف المشروع
+
+- تطوير نواة Linux وإعدادها للمشروع.
+- استخدام BusyBox للأدوات الأساسية في المراحل الأولى.
+- تطوير أدوات نظام خاصة باسم Aluox.
+- إنشاء مدير حزم ومستودعات خاصة.
+- تطوير متجر تطبيقات باسم Aluox Store.
+- تصميم بيئة سطح مكتب خاصة.
+- دعم ARM64 والتخطيط لـ x86_64.
+- بناء نظام قابل للتوسع والتطوير.
+
+مراحل التطوير
+
+يبدأ العمل على ARM64 باستخدام بيئة التطوير المتاحة، ثم يتوسع تدريجيًا نحو نظام مكتبي متكامل، مع التخطيط لدعم أجهزة الكمبيوتر مستقبلًا.
+
+حالة المشروع: تجريبي وقيد التطوير.
+
+---
+
+English Description
+
+Aluox OS is an experimental Linux distribution project with its own visual and technical identity.
+
+The project aims to gradually build an operating system using fundamental Linux components while developing custom tools, applications, and a dedicated user experience under the Aluox name.
+
+Initial development targets ARM64, with future plans for x86_64 support.
 
 Project Goals
 
-- Build a Linux system using its fundamental components.
-- Configure and develop the Linux kernel for the project's needs.
-- Use BusyBox for essential system utilities during early development.
-- Develop custom system tools under the Aluox name.
-- Create dedicated package management tools and repositories.
-- Develop a dedicated application store called Aluox Store.
-- Design and customize the desktop environment.
-- Work toward ARM64 and x86_64 architecture support.
-- Build a system designed for future expansion and improvement.
+- Configure and develop the Linux kernel for the project.
+- Use BusyBox for essential early system utilities.
+- Develop custom Aluox system tools.
+- Create a dedicated package manager and repositories.
+- Develop an application store called Aluox Store.
+- Design a customized desktop environment.
+- Target ARM64 and plan for x86_64 support.
+- Build a system designed for future expansion.
 
 Development Roadmap
 
-Development begins with ARM64 using the currently available development environment. The project will gradually move toward a complete desktop Linux distribution, with future work planned for x86_64 computer systems.
+Development begins with ARM64 and will gradually expand toward a desktop Linux distribution, with x86_64 support planned for the future.
 
-Project Status: Experimental and under active development. Components and plans may change as development progresses.
+Project Status: Experimental and under active development. Features and plans may change as development progresses.
